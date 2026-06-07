@@ -382,7 +382,7 @@ export const contactInfo = {
   phone2: "+91-8929999949",
   whatsapp: "919779997909",
   whatsappMessage: "Hello! I'm interested in booking a holiday package with Sky Enterprises Tours & Travels. Please help me.",
-  email: "info@skyenterprisestravels.com",
+  email: "sky.enterprises2208@gmail.com",
   emailSubject: "Holiday Package Enquiry - Sky Enterprises Tours & Travels",
   address: "",
   hours: "Mon-Sat: 9:30 AM - 7:00 PM | Sun: 10:00 AM - 4:00 PM",
