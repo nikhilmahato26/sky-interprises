@@ -40,11 +40,7 @@ export default function Navbar() {
         initial={{ y: -80 }}
         animate={{ y: 0 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-400 ${
-          scrolled
-            ? "bg-white/95 backdrop-blur-md shadow-navy border-b border-gray-100"
-            : "bg-transparent"
-        }`}
+        className="fixed top-0 left-0 right-0 z-50 bg-white shadow-navy border-b border-gray-100"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-20 md:h-24">
@@ -52,14 +48,10 @@ export default function Navbar() {
             <a
               href="#hero"
               onClick={(e) => { e.preventDefault(); handleNav("#hero"); }}
-              className={`flex items-center gap-3 focus:outline-none px-3 py-2 transition-all duration-300 ${
-                scrolled
-                  ? "bg-transparent"
-                  : "bg-white/10 border border-white/25 backdrop-blur-sm"
-              }`}
+              className="flex items-center gap-3 focus:outline-none px-3 py-2"
             >
               <img src={logo} alt="Sky Enterprises Tours & Travels" className="h-14 md:h-16 w-auto" />
-              <div className={`hidden sm:block transition-colors duration-300 ${scrolled ? "text-navy-900" : "text-white"}`}>
+              <div className="hidden sm:block text-navy-900">
                 <div className="font-display font-bold text-base leading-none tracking-wide">
                   SKY ENTERPRISES
                 </div>
@@ -80,13 +72,7 @@ export default function Navbar() {
                     href={link.href}
                     onClick={(e) => { e.preventDefault(); handleNav(link.href); }}
                     className={`relative px-3 py-2 text-sm font-medium tracking-wide transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-gold-400 rounded-sm ${
-                      scrolled
-                        ? isActive
-                          ? "text-navy-900"
-                          : "text-navy-600 hover:text-navy-900"
-                        : isActive
-                        ? "text-white"
-                        : "text-white/80 hover:text-white"
+                      isActive ? "text-navy-900" : "text-navy-600 hover:text-navy-900"
                     }`}
                   >
                     {link.label}
@@ -105,20 +91,14 @@ export default function Navbar() {
             <div className="flex items-center gap-3">
               <a
                 href={`tel:${brand.phone}`}
-                className={`hidden md:flex items-center gap-2 px-4 py-2 text-sm font-semibold tracking-wide transition-all duration-300 ${
-                  scrolled
-                    ? "bg-navy-900 text-white hover:bg-navy-700"
-                    : "bg-white/10 text-white border border-white/30 hover:bg-white hover:text-navy-900 backdrop-blur-sm"
-                }`}
+                className="hidden md:flex items-center gap-2 px-4 py-2 text-sm font-semibold tracking-wide transition-all duration-300 bg-navy-900 text-white hover:bg-navy-700"
               >
                 <FiPhone size={14} />
                 {brand.phone}
               </a>
               <button
                 onClick={() => setMobileOpen(!mobileOpen)}
-                className={`lg:hidden p-2 focus:outline-none transition-colors ${
-                  scrolled ? "text-navy-900" : "text-white"
-                }`}
+                className="lg:hidden p-2 focus:outline-none text-navy-900"
                 aria-label="Toggle menu"
               >
                 {mobileOpen ? <FiX size={22} /> : <FiMenu size={22} />}
