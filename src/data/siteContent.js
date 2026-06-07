@@ -14,8 +14,8 @@ export const brand = {
   phone: "+91-9779997909",
   phone2: "+91-8929999949",
   whatsapp: "919779997909",
-  email: "info@skyenterprisestravels.com",
-  address: "",
+    email: "sky.enterprises2208@gmail.com",
+  address: "123, MG Road, Delhi, India\nPlot No 1353, JLPL Industrial Park, Sector 82, Mohali\nBranch Office\nOffice No. 321, Block - D, Chandigarh City Centre, VIP Road, Zirakpur",
   gst: "",
   socialLinks: {
     instagram: "#",
