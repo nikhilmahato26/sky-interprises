@@ -126,15 +126,28 @@ export default function Contact({ showToast }) {
                   </div>
                 </div>
 
-                {/* Map link */}
-                <a
-                  href={contactInfo.mapUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-5 inline-flex items-center gap-1.5 text-gold-400 text-sm font-semibold hover:text-gold-300 transition-colors"
-                >
-                  View on Google Maps →
-                </a>
+                {/* Map iframe */}
+                <div className="mt-5">
+                  <iframe
+                    title="Office Location"
+                    src="https://www.google.com/maps?q=30.638210,76.819466&z=15&output=embed"
+                    width="100%"
+                    height="160"
+                    style={{ border: 0 }}
+                    allowFullScreen=""
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    className="w-full"
+                  />
+                  <a
+                    href={contactInfo.mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 inline-flex items-center gap-1.5 text-gold-400 text-xs font-semibold hover:text-gold-300 transition-colors"
+                  >
+                    View on Google Maps →
+                  </a>
+                </div>
               </div>
 
               {/* Why choose us */}

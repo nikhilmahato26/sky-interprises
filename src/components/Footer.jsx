@@ -70,7 +70,14 @@ export default function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
                 <FiMapPin size={15} className="text-gold-400 mt-0.5 flex-shrink-0" />
-                <span className="text-navy-300 text-sm">{brand.address}</span>
+                <div className="text-sm space-y-2">
+                  {brand.offices.map((office) => (
+                    <div key={office.label}>
+                      <p className="font-bold text-white">{office.label}</p>
+                      <p className="text-navy-300 mt-0.5 pl-2">{office.address}</p>
+                    </div>
+                  ))}
+                </div>
               </li>
               <li>
                 <a href={`tel:${brand.phone}`} className="flex items-center gap-3 text-navy-300 hover:text-gold-400 transition-colors text-sm">

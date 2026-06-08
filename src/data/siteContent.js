@@ -15,11 +15,11 @@ export const brand = {
   phone2: "+91-8929999949",
   whatsapp: "919779997909",
     email: "sky.enterprises2208@gmail.com",
-  address: `Head Office :
-Plot No 1353, JLPL Industrial Park, Sector 82, Mohali
-Branch Office
-Office No. 321, Block - D, Chandigarh City Centre, VIP Road, Zirakpur
-`,
+  address: `Head Office : Plot No 1353, JLPL Industrial Park, Sector 82, Mohali | Branch Office : Office No. 321, Block - D, Chandigarh City Centre, VIP Road, Zirakpur`,
+  offices: [
+    { label: "Head Office :", address: "Plot No 1353, JLPL Industrial Park, Sector 82, Mohali" },
+    { label: "Branch Office :", address: "Office No. 321, Block - D, Chandigarh City Centre, VIP Road, Zirakpur" },
+  ],
   gst: "",
   socialLinks: {
     instagram: "#",
@@ -390,5 +390,5 @@ export const contactInfo = {
   emailSubject: "Holiday Package Enquiry - Sky Enterprises Tours & Travels",
   address: "123, MG Road, Delhi, India\nPlot No 1353, JLPL Industrial Park, Sector 82, Mohali\nBranch Office\nOffice No. 321, Block - D, Chandigarh City Centre, VIP Road, Zirakpur",
   hours: "Mon-Sat: 9:30 AM - 7:00 PM | Sun: 10:00 AM - 4:00 PM",
-  mapUrl: "#",
+  mapUrl: "https://maps.google.com/?q=30.638210,76.819466",
 };
