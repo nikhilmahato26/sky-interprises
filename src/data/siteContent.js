@@ -15,7 +15,11 @@ export const brand = {
   phone2: "+91-8929999949",
   whatsapp: "919779997909",
     email: "sky.enterprises2208@gmail.com",
-  address: "123, MG Road, Delhi, India\nPlot No 1353, JLPL Industrial Park, Sector 82, Mohali\nBranch Office\nOffice No. 321, Block - D, Chandigarh City Centre, VIP Road, Zirakpur",
+  address: `Head Office :
+Plot No 1353, JLPL Industrial Park, Sector 82, Mohali
+Branch Office
+Office No. 321, Block - D, Chandigarh City Centre, VIP Road, Zirakpur
+`,
   gst: "",
   socialLinks: {
     instagram: "#",
