@@ -32,9 +32,15 @@ const contactCards = [
   {
     icon: FiMail,
     label: "Email Us",
-    value: brand.email,
+    value: (
+      <span className="block break-all">
+        {brand.email}
+        <span className="block text-white/50 text-[10px] my-0.5">and</span>
+        {brand.email2}
+      </span>
+    ),
     sub: "We reply within 4 hours",
-    href: `mailto:${brand.email}?subject=${encodeURIComponent(contactInfo.emailSubject)}`,
+    href: `mailto:${brand.email},${brand.email2}?subject=${encodeURIComponent(contactInfo.emailSubject)}`,
     bg: "bg-amber-warm",
     accent: "text-white",
   },
@@ -77,7 +83,7 @@ export default function Contact({ showToast }) {
                     <Icon size={20} className="text-white" />
                   </div>
                   <p className="text-white/70 text-xs font-semibold tracking-wide uppercase mb-1">{card.label}</p>
-                  <p className="text-white font-semibold text-sm">{card.value}</p>
+                  <div className="text-white font-semibold text-sm">{card.value}</div>
                   <p className="text-white/60 text-xs mt-0.5">{card.sub}</p>
                 </a>
               );

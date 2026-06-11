@@ -90,7 +90,7 @@ export default function ContactForm({ showToast }) {
       } else {
         const subject = encodeURIComponent(contactInfo.emailSubject);
         const body = buildEmailBody();
-        window.location.href = `mailto:${contactInfo.email}?subject=${subject}&body=${body}`;
+        window.location.href = `mailto:${contactInfo.email},${contactInfo.email2}?subject=${subject}&body=${body}`;
         showToast("Opening your email client with enquiry details!");
       }
 

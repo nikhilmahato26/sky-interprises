@@ -97,6 +97,12 @@ export default function Footer() {
                   {brand.email}
                 </a>
               </li>
+              <li>
+                <a href={`mailto:${brand.email2}`} className="flex items-center gap-3 text-navy-300 hover:text-gold-400 transition-colors text-sm">
+                  <FiMail size={15} className="text-gold-400 flex-shrink-0" />
+                  {brand.email2}
+                </a>
+              </li>
             </ul>
             <a
               href={whatsappUrl}
